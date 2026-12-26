@@ -1,7 +1,10 @@
 <!-- albero:inizio -->
 <p align="center">
   <a href="https://andrea-perrone.github.io/albero-progetti/">
-    <img src="albero.webp" width="800" alt="Albero dei progetti in 3D">
+    <picture>
+      <source srcset="albero.avif" type="image/avif">
+      <img src="albero.webp" width="800" alt="Project's Tree: l'albero dei progetti in 3D">
+    </picture>
   </a>
 </p>
 <p align="center">
